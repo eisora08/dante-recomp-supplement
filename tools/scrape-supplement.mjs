@@ -122,7 +122,14 @@ async function main() {
   }
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
   apps.sort((a, b) => a.id.localeCompare(b.id));
-  const out = { updated: new Date().toISOString(), source: SITE, apps };
+  // Keep the previous timestamp when the app list is unchanged so scheduled
+  // runs do not produce empty commits.
+  let updated = new Date().toISOString();
+  try {
+    const prev = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+    if (prev && JSON.stringify(prev.apps || []) === JSON.stringify(apps)) updated = prev.updated || updated;
+  } catch {}
+  const out = { updated, source: SITE, apps };
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n');
   console.log('stats:', JSON.stringify(stats), '| wrote', apps.length, 'apps to supplement.json');
 }
