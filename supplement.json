@@ -1,0 +1,100 @@
+{
+  "updated": "2026-12-10T23:10:14.297Z",
+  "source": "https://recomplauncher.com",
+  "apps": [
+    {
+      "id": "downloads",
+      "name": "Triforce",
+      "game": "Legend of Zelda Ocarina of time",
+      "origin": "pc",
+      "repo": "git.triforceproject.com/triforce/downloads",
+      "author": "triforce",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "Setup and tools for Triforce, a PC version that runs from your own copy of the game.",
+      "hero": "https://recomplauncher.com/og/pc/downloads.jpg?v=f0041f00ed",
+      "cover": "https://recomplauncher.com/og/pc/downloads.jpg?v=f0041f00ed",
+      "tags": []
+    },
+    {
+      "id": "fe3h-recomp-2",
+      "name": "FE3H Recomp",
+      "game": "Fire Emblem: Three Houses",
+      "origin": "pc",
+      "repo": "git.onerag90.de/recomps/fe3h-recomp",
+      "author": "recomps",
+      "systems": [
+        "windows"
+      ],
+      "blurb": "A PC recomp of Fire Emblem: Three Houses. Bring your own copy of the game, extracted to files at version 1.2.0.",
+      "hero": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=7e15e2f6d0",
+      "cover": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=7e15e2f6d0",
+      "tags": []
+    },
+    {
+      "id": "hookshot",
+      "name": "Hookshot",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "origin": "pc",
+      "repo": "git.notrexed.dev/Hookshot/Hookshot",
+      "author": "Hookshot",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake",
+      "hero": "https://recomplauncher.com/og/pc/hookshot.jpg?v=63e87e0847",
+      "cover": "https://recomplauncher.com/og/pc/hookshot.jpg?v=63e87e0847",
+      "tags": []
+    },
+    {
+      "id": "longshot",
+      "name": "Longshot",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "origin": "pc",
+      "repo": "git.magicbean.dev/MagicBeanDev/Longshot",
+      "author": "MagicBeanDev",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "Ocarina of Time from the Switch 2, running natively on Windows and Linux. The continuation of Hookshot.",
+      "hero": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
+      "cover": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
+      "tags": []
+    },
+    {
+      "id": "rekarina",
+      "name": "Rekarina",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "origin": "pc",
+      "repo": "git.rekarina.dev/rekarina/rekarina",
+      "author": "rekarina",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "A native PC port recompiled from the Switch 2 code: smooth past 60 fps, DLSS and FSR, Windows, Linux and Steam Deck.",
+      "hero": "https://recomplauncher.com/og/pc/rekarina.jpg?v=a214b3c026",
+      "cover": "https://recomplauncher.com/og/pc/rekarina.jpg?v=a214b3c026",
+      "tags": []
+    },
+    {
+      "id": "sixmoon",
+      "name": "sixmoon 3",
+      "game": "Grand Theft Auto VI",
+      "origin": "pc",
+      "repo": "git.sixmoon.org/SrMoon/sixmoon",
+      "author": "SrMoon",
+      "systems": [
+        "windows"
+      ],
+      "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy: DLSS, frame generation, ray tracing, cloud saves, ranking and achievements.",
+      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=11ef987753",
+      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=11ef987753",
+      "tags": []
+    }
+  ]
+}
