@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:43:34.755Z",
+  "updated": "2026-12-16T08:38:17.351Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -83,7 +83,7 @@
     },
     {
       "id": "sixmoon",
-      "name": "sixmoon 4",
+      "name": "sixmoon 5",
       "game": "Grand Theft Auto VI",
       "origin": "pc",
       "repo": "git.sixmoon.org/SrMoon/sixmoon",
@@ -92,8 +92,8 @@
         "windows"
       ],
       "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy: DLSS, frame generation, ray tracing, cloud saves, ranking and achievements.",
-      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=b03896a5fb",
-      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=b03896a5fb",
+      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=6644eecef5",
+      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=6644eecef5",
       "tags": []
     }
   ]
