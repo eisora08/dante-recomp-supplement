@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:17:57.217Z",
+  "updated": "2026-12-19T21:23:49.377Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -70,8 +70,8 @@
       "name": "Rekarina",
       "game": "The Legend of Zelda: Ocarina of Time",
       "origin": "pc",
-      "repo": "git.rekarina.dev/rekarina/rekarina",
-      "author": "rekarina",
+      "repo": "hooxielooxie/Rekarina",
+      "author": "hooxielooxie",
       "systems": [
         "windows",
         "linux"
