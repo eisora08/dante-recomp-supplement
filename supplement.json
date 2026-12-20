@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:23:49.377Z",
+  "updated": "2026-12-20T05:07:51.680Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -63,22 +63,6 @@
       "blurb": "Ocarina of Time from the Switch 2, running natively on Windows and Linux. The continuation of Hookshot.",
       "hero": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
       "cover": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
-      "tags": []
-    },
-    {
-      "id": "rekarina",
-      "name": "Rekarina",
-      "game": "The Legend of Zelda: Ocarina of Time",
-      "origin": "pc",
-      "repo": "hooxielooxie/Rekarina",
-      "author": "hooxielooxie",
-      "systems": [
-        "windows",
-        "linux"
-      ],
-      "blurb": "A native PC port recompiled from the Switch 2 code: smooth past 60 fps, DLSS and FSR, Windows, Linux and Steam Deck.",
-      "hero": "https://recomplauncher.com/og/pc/rekarina.jpg?v=a214b3c026",
-      "cover": "https://recomplauncher.com/og/pc/rekarina.jpg?v=a214b3c026",
       "tags": []
     },
     {
