@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:07:51.680Z",
+  "updated": "2026-12-22T14:08:43.855Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -14,8 +14,8 @@
         "linux"
       ],
       "blurb": "Setup and tools for Triforce, a PC version that runs from your own copy of the game.",
-      "hero": "https://recomplauncher.com/og/pc/downloads.jpg?v=f0041f00ed",
-      "cover": "https://recomplauncher.com/og/pc/downloads.jpg?v=f0041f00ed",
+      "hero": "https://recomplauncher.com/og/pc/downloads.jpg?v=a57fcaa026",
+      "cover": "https://recomplauncher.com/og/pc/downloads.jpg?v=a57fcaa026",
       "tags": []
     },
     {
@@ -29,8 +29,8 @@
         "windows"
       ],
       "blurb": "A PC recomp of Fire Emblem: Three Houses. Bring your own copy of the game, extracted to files at version 1.2.0.",
-      "hero": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=7e15e2f6d0",
-      "cover": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=7e15e2f6d0",
+      "hero": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=e35d03392d",
+      "cover": "https://recomplauncher.com/og/pc/fe3h-recomp-2.jpg?v=e35d03392d",
       "tags": []
     },
     {
@@ -45,8 +45,8 @@
         "linux"
       ],
       "blurb": "A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake",
-      "hero": "https://recomplauncher.com/og/pc/hookshot.jpg?v=63e87e0847",
-      "cover": "https://recomplauncher.com/og/pc/hookshot.jpg?v=63e87e0847",
+      "hero": "https://recomplauncher.com/og/pc/hookshot.jpg?v=199fde8789",
+      "cover": "https://recomplauncher.com/og/pc/hookshot.jpg?v=199fde8789",
       "tags": []
     },
     {
@@ -61,8 +61,8 @@
         "linux"
       ],
       "blurb": "Ocarina of Time from the Switch 2, running natively on Windows and Linux. The continuation of Hookshot.",
-      "hero": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
-      "cover": "https://recomplauncher.com/og/pc/longshot.jpg?v=430e0f73b3",
+      "hero": "https://recomplauncher.com/og/pc/longshot.jpg?v=ef3eccf4de",
+      "cover": "https://recomplauncher.com/og/pc/longshot.jpg?v=ef3eccf4de",
       "tags": []
     },
     {
@@ -76,8 +76,8 @@
         "windows"
       ],
       "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy, for NVIDIA, AMD and Intel: upscaling, frame generation, ray tracing, cloud saves…",
-      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=ecb56bd53e",
-      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=ecb56bd53e",
+      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
+      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
       "tags": []
     }
   ]
