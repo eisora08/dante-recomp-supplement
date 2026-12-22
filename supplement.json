@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:08:43.855Z",
+  "updated": "2026-12-22T23:11:27.041Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -78,6 +78,22 @@
       "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy, for NVIDIA, AMD and Intel: upscaling, frame generation, ray tracing, cloud saves…",
       "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
       "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
+      "tags": []
+    },
+    {
+      "id": "vodka",
+      "name": "VODKA",
+      "game": "Grand Theft Auto VI",
+      "origin": "pc",
+      "repo": "git.vodka.build/skuza/vodka",
+      "author": "skuza",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "hero": "https://recomplauncher.com/og/pc/vodka.jpg?v=be66c158ed",
+      "cover": "https://recomplauncher.com/og/pc/vodka.jpg?v=be66c158ed",
       "tags": []
     }
   ]
