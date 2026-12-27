@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:25:28.227Z",
+  "updated": "2026-12-27T22:20:47.082Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -83,7 +83,7 @@
     },
     {
       "id": "sixmoon",
-      "name": "sixmoon 6",
+      "name": "sixmoon 7",
       "game": "Grand Theft Auto VI",
       "origin": "pc",
       "repo": "git.sixmoon.org/SrMoon/sixmoon",
@@ -92,8 +92,8 @@
         "windows"
       ],
       "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy, for NVIDIA, AMD and Intel: upscaling, frame generation, ray tracing, cloud saves…",
-      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
-      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=177ea9f1ec",
+      "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=7b6590ebc6",
+      "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=7b6590ebc6",
       "tags": []
     }
   ]
