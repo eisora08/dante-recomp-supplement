@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:36:05.713Z",
+  "updated": "2027-01-01T19:55:12.707Z",
   "source": "https://recomplauncher.com",
   "apps": [
     {
@@ -79,6 +79,21 @@
       "blurb": "Ocarina of Time from the Switch 2, running natively on Windows and Linux. The continuation of Hookshot.",
       "hero": "https://recomplauncher.com/og/pc/longshot.jpg?v=ef3eccf4de",
       "cover": "https://recomplauncher.com/og/pc/longshot.jpg?v=ef3eccf4de",
+      "tags": []
+    },
+    {
+      "id": "shadow-of-rome-recompiled",
+      "name": "Shadow of Rome Recompiled",
+      "game": "Shadow of Rome",
+      "origin": "pc",
+      "repo": "Korvonordico/shadow-of-rome-recompiled",
+      "author": "Korvonordico",
+      "systems": [
+        "windows"
+      ],
+      "blurb": "Shadow of Rome (PS2) native PC port via static recompilation. Experimental: reaches the first arena in 3D, with keyboard, enemies and sound. Not fully playable",
+      "hero": "https://recomplauncher.com/og/pc/shadow-of-rome-recompiled.jpg?v=9cafce958f",
+      "cover": "https://recomplauncher.com/og/pc/shadow-of-rome-recompiled.jpg?v=9cafce958f",
       "tags": []
     },
     {
