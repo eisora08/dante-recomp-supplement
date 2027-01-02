@@ -1,7 +1,22 @@
 {
-  "updated": "2027-01-01T19:55:12.707Z",
+  "updated": "2027-01-02T06:28:37.084Z",
   "source": "https://recomplauncher.com",
   "apps": [
+    {
+      "id": "appleheadreexperience",
+      "name": "Applehead Re-Experience",
+      "game": "Michael Jackson: The Experience",
+      "origin": "pc",
+      "repo": "ey-liam/AppleheadReExperience",
+      "author": "ey-liam",
+      "systems": [
+        "windows"
+      ],
+      "blurb": "Native PC port of Michael Jackson: The Experience for Xbox 360. Bring your own copy of the game.",
+      "hero": "https://recomplauncher.com/og/pc/appleheadreexperience.jpg?v=31cfe4b61f",
+      "cover": "https://recomplauncher.com/og/pc/appleheadreexperience.jpg?v=31cfe4b61f",
+      "tags": []
+    },
     {
       "id": "downloads",
       "name": "Triforce",
@@ -16,6 +31,21 @@
       "blurb": "Setup and tools for Triforce, a PC version that runs from your own copy of the game.",
       "hero": "https://recomplauncher.com/og/pc/downloads.jpg?v=a57fcaa026",
       "cover": "https://recomplauncher.com/og/pc/downloads.jpg?v=a57fcaa026",
+      "tags": []
+    },
+    {
+      "id": "dw3-xbe-recomp",
+      "name": "Dynasty Warriors 3 XBE Recomp",
+      "game": "Dynasty Warriors 3",
+      "origin": "pc",
+      "repo": "XthemastaX/DW3-XBE-Recomp",
+      "author": "XthemastaX",
+      "systems": [
+        "windows"
+      ],
+      "blurb": "Unofficial native PC port of Dynasty Warriors 3 from the Xbox, with Xtreme Legends content. You supply your own discs.",
+      "hero": "https://recomplauncher.com/og/pc/dw3-xbe-recomp.jpg?v=45d905c565",
+      "cover": "https://recomplauncher.com/og/pc/dw3-xbe-recomp.jpg?v=45d905c565",
       "tags": []
     },
     {
@@ -82,18 +112,66 @@
       "tags": []
     },
     {
-      "id": "shadow-of-rome-recompiled",
-      "name": "Shadow of Rome Recompiled",
-      "game": "Shadow of Rome",
+      "id": "madworldrecomp",
+      "name": "MadWorld Recomp",
+      "game": "MadWorld",
       "origin": "pc",
-      "repo": "Korvonordico/shadow-of-rome-recompiled",
-      "author": "Korvonordico",
+      "repo": "Taktloss/MadWorldRecomp",
+      "author": "Taktloss",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "MadWorld (Wii, 2009) running natively on PC. Bring your own European disc; the game is built on your computer.",
+      "hero": "https://recomplauncher.com/og/pc/madworldrecomp.jpg?v=a8ba77f9cf",
+      "cover": "https://recomplauncher.com/og/pc/madworldrecomp.jpg?v=a8ba77f9cf",
+      "tags": []
+    },
+    {
+      "id": "nfl-blitz-2000-recomp",
+      "name": "NFL Blitz 2000 Recomp",
+      "game": "NFL Blitz 2000",
+      "origin": "pc",
+      "repo": "djultra64/NFL-Blitz-2000-Recomp",
+      "author": "djultra64",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "Native PC port of NFL Blitz 2000 for Dreamcast with 16:9 menus, resolutions up to 4K, private online matches and optional 2027 rosters.",
+      "hero": "https://recomplauncher.com/og/pc/nfl-blitz-2000-recomp.jpg?v=379824a886",
+      "cover": "https://recomplauncher.com/og/pc/nfl-blitz-2000-recomp.jpg?v=379824a886",
+      "tags": []
+    },
+    {
+      "id": "nsmb-wii-recompilation-online",
+      "name": "NSMB Wii Recompilation Online",
+      "game": "New Super Mario Bros. Wii",
+      "origin": "pc",
+      "repo": "iluvfrootloops/NSMB-Wii-Recompilation-Online",
+      "author": "iluvfrootloops",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "Online multiplayer fork of the New Super Mario Bros. Wii native PC port: up to 8 players, each on their own screen, sharing the same levels.",
+      "hero": "https://recomplauncher.com/og/pc/nsmb-wii-recompilation-online.jpg?v=b0aaf641b5",
+      "cover": "https://recomplauncher.com/og/pc/nsmb-wii-recompilation-online.jpg?v=b0aaf641b5",
+      "tags": []
+    },
+    {
+      "id": "rudis",
+      "name": "Rudis",
+      "game": "Colosseum: Road to Freedom",
+      "origin": "pc",
+      "repo": "FarCry2Enjoyer/rudis",
+      "author": "FarCry2Enjoyer",
       "systems": [
         "windows"
       ],
-      "blurb": "Shadow of Rome (PS2) native PC port via static recompilation. Experimental: reaches the first arena in 3D, with keyboard, enemies and sound. Not fully playable",
-      "hero": "https://recomplauncher.com/og/pc/shadow-of-rome-recompiled.jpg?v=9cafce958f",
-      "cover": "https://recomplauncher.com/og/pc/shadow-of-rome-recompiled.jpg?v=9cafce958f",
+      "blurb": "Colosseum: Road to Freedom on Windows with widescreen, higher resolutions, an unlocked camera and a settings menu. You need your own disc.",
+      "hero": "https://recomplauncher.com/og/pc/rudis.jpg?v=0989dc6760",
+      "cover": "https://recomplauncher.com/og/pc/rudis.jpg?v=0989dc6760",
       "tags": []
     },
     {
@@ -109,6 +187,22 @@
       "blurb": "Grand Theft Auto VI natively on Windows from your own Xbox Series copy, for NVIDIA, AMD and Intel: upscaling, frame generation, ray tracing, cloud saves…",
       "hero": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=7b6590ebc6",
       "cover": "https://recomplauncher.com/og/pc/sixmoon.jpg?v=7b6590ebc6",
+      "tags": []
+    },
+    {
+      "id": "street-fighter-ex-3-recomp",
+      "name": "Street Fighter EX 3 Recomp",
+      "game": "Street Fighter EX3",
+      "origin": "pc",
+      "repo": "djultra64/Street-Fighter-EX-3-Recomp",
+      "author": "djultra64",
+      "systems": [
+        "windows",
+        "linux"
+      ],
+      "blurb": "A native PC port of Street Fighter EX3 for Windows and Linux, with progressive 16:9 video, Arcade, Versus and experimental crossplay online.",
+      "hero": "https://recomplauncher.com/og/pc/street-fighter-ex-3-recomp.jpg?v=f32229e69e",
+      "cover": "https://recomplauncher.com/og/pc/street-fighter-ex-3-recomp.jpg?v=f32229e69e",
       "tags": []
     },
     {
